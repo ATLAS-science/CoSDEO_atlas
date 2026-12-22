@@ -1,0 +1,16 @@
+# CoSDEO 2016 (5th CoSDEO), held with PERCOM 2016
+# source: https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html; https://dblp.org/rec/conf/percom/ZhongKC16; https://dblp.org/rec/conf/percom/LeKSH16; https://dblp.org/rec/conf/percom/AngSH16; https://dblp.org/rec/conf/percom/YigitlerJ16; https://dblp.org/rec/conf/percom/ZhangWGMW16; https://dblp.org/rec/conf/percom/RajaS16 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Flora D. Salim {Flora D. Salim Dblpaixbffe} [organizer]; Stephan Sigg {Stephan Sigg Dblpicxfbff} [organizer]; Chenren Xu {Chenren Xu Dblpjexiigf} [organizer]
+@session Invited talks | 
+@keynote A Decade Later - Challenges: Device-free Passive Localization for Wireless Environments | Moustafa Youssef {Moustafa Youssef Dblpfcxhch}
+@invited Enabling Efficient Deep Learning Inference on Mobile Devices | Sourav Bhattacharya {Sourav Bhattacharya Dblpgjxdgdh}
+@session Depth, sound, and environmental sensors | 
+QuickFind: Fast and contact-free object detection using a depth sensor | Henry Zhong {Henry Zhong Dblpbhixjhhd}; Salil S. Kanhere {Salil S. Kanhere Dblpecxiea}; Chun Tung Chou {Chun Tung Chou Dblphjxibc}
+Nondeterministic sound source localization with smartphones in crowdsensing | Duc Viet Le {Duc Viet Le Dblpcbixhegjyc}; Jacob W. Kamminga {Jacob W. Kamminga Dblpbhixjibd}; Hans Scholten {Hans Scholten Dblpsxhansscholten}; Paul J. M. Havinga {Paul J. M. Havinga Dblphxpauljmhavinga}
+Human occupancy recognition with multivariate ambient sensors | Irvan Bastian Arief Ang {Irvan Bastian Arief Ang Dblpbhixjifb}; Flora Dilys Salim {Flora D. Salim Dblpaixbffe}; Margaret Hamilton {Margaret Hamilton Dblpafxehjc}
+@session RF-based sensing | 
+Experimental accuracy assessment of radio tomographic imaging methods | Hüseyin Yigitler {Hüseyin Yigitler Dblpbchxbaaa}; Riku Jäntti {Riku Jäntti Dblpjxrikujantti}
+Device-free wireless localization and activity recognition with deep learning | Xiao Zhang {Xiao Zhang Dblpejxeehi}; Jie Wang {Jie Wang Dblpcjxfcfjyd}; Qinghua Gao {Qinghua Gao Dblpgbxheei}; Xiaorui Ma {Xiaorui Ma Dblpbghxabch}; Hongyu Wang {Hongyu Wang Dblpjgxdjjfyb}
+Applicability of RF-based methods for emotion recognition: A survey | Muneeba Raja {Muneeba Raja Dblpbhixjidb}; Stephan Sigg {Stephan Sigg Dblpicxfbff}

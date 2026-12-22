@@ -1,0 +1,7 @@
+# One row per edition of CoSDEO. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2010	1	arcs	February 22-25, 2010	Hannover, Germany	https://dblp.org/db/conf/arcs/arcs2010w.html
+2	2011	2	arcs	February 22-25, 2011	Como, Italy	http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+3	2011	3		December 9, 2011	Copenhagen, Denmark	https://www.ibr.cs.tu-bs.de/dus/cosdeo/technicalprogram.html
+4	2013	4	ubicomp	September 8-12, 2013	Zurich, Switzerland	https://dblp.org/db/conf/huc/ubicomp2013ap.html
+5	2016	5	percom	March 18, 2016	Sydney, Australia	https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html

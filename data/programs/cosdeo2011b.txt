@@ -1,0 +1,6 @@
+# CoSDEO 2011 (3rd CoSDEO)
+# source: https://www.ibr.cs.tu-bs.de/dus/cosdeo/technicalprogram.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Evaluation of two Control Systems for Smart Environments | Martin Dyrba {Martin Dyrba Dblpebxbadhd}; Robert Nicolay; Sebastian Bader {Sebastian Bader Dblpaaxdbfayb}; Thomas Kirste {Thomas Kirste Dblphdxbbjc}
+Challenges for device-free radio-based activity recognition | Markus Scholz {Markus Scholz Dblpadxdhj}; Stephan Sigg {Stephan Sigg Dblpicxfbff}; Hedda R. Schmidtke {Hedda R. Schmidtke Dblpffxfcaf}; Michael Beigl {Michael Beigl Dblpjhxebhi}

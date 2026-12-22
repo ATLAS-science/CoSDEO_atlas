@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,session,Applications and systems for context computing,Stephan Sigg,,,cosdeo2010.txt
+1,2010,paper,Integrating Context Awareness with SOA: Case Studies for Serviceoriented and Context-based Architectures,Raphael Zender; Ulrike Lucke; Djamshid Tavangarian,Applications and systems for context computing,,cosdeo2010.txt
+1,2010,paper,"A Tool Chain for a Lightweight, Robust and Uncertainty-based Context Classification System (CCS)",Henning Günther; Firas El Simrany; Martin Berchtold; Michael Beigl,Applications and systems for context computing,,cosdeo2010.txt
+1,2010,paper,"Recording a Complex, Multi Modal Activity Data Set for Context Recognition",Paul Lukowicz; Gerald Pirkl; David Bannach; Florian Wagner; Alberto Calatroni; Kilian Förster; Thomas Holleczek; Mirco Rossi; Daniel Roggen; Gerhard Tröster; Jakob Doppler; Clemens Holzmann; Andreas Riener; Alois Ferscha; Ricardo Chavarriaga,Applications and systems for context computing,,cosdeo2010.txt
+1,2010,paper,"Activity Recognition Using Inertial Sensing for Healthcare, Wellbeing and Sports Applications: A Survey",Akin Avci; Stephan Bosch; Mihai Marin-Perianu; Raluca Marin-Perianu; Paul J. M. Havinga,Applications and systems for context computing,,cosdeo2010.txt
+1,2010,session,Design and development of context systems,Martin Berchtold,,,cosdeo2010.txt
+1,2010,paper,DAG Based Context Reasoning: Optimised DAG Creation,Niklas Klein; Klaus David; Stephan Sigg; Michael Beigl,Design and development of context systems,,cosdeo2010.txt
+1,2010,paper,Trust as a Design Aspect of Context Aware Systems,Shakib Manouchehri; Matthias Söllner; Jan Marco Leimeister,Design and development of context systems,,cosdeo2010.txt
+1,2010,paper,An Object-Oriented and Context-Aware Approach for Distributed Mobile Applications,Daniel Graff; Matthias Werner; Helge Parzyjegla; Jan Richling; Gero Mühl,Design and development of context systems,,cosdeo2010.txt
+2,2011,session,Papers,,,,cosdeo2011.txt
+2,2011,paper,Scheduling for a Modular Activity Recognition System to Reduce Energy Consumption on SmartPhones,Martin Berchtold; Henning Günther; Matthias Budde; Michael Beigl,Papers,,cosdeo2011.txt
+2,2011,paper,Effective Performance Metrics for Evaluating Activity Recognition Methods,Tim van Kasteren; Hande Özgür Alemdar; Cem Ersoy,Papers,,cosdeo2011.txt
+2,2011,paper,"Integrated Tool Chain for Recording, Handling, and Utilizing Large, Multimodal Context Data Sets for Context Recognition Systems",David Bannach; Paul Lukowicz,Papers,,cosdeo2011.txt
+2,2011,paper,Context Source: A Smartphone Application for Serving Context to a Generic Context Provisioning System,Michael Knappmeyer; Daniel Brettschneider; Saad Liaquat Kiani; Ralf Tönjes,Papers,,cosdeo2011.txt
+2,2011,paper,Conceptual Integration of Security Management in Designing Context-aware Environments,Philipp Lehsten; Ulrike Lucke; Djamshid Tavangarian,Papers,,cosdeo2011.txt
+2,2011,paper,Survey on Evaluation of Context Provisioning Middleware,Michael Knappmeyer; Saad Liaquat Kiani; Nigel Baker; Ahsan Ikram; Ralf Tönjes,Papers,,cosdeo2011.txt
+2,2011,paper,Context Awareness Through the RF-channel,Markus Reschke; Sebastian Schwarzl; Johannes Starosta; Stephan Sigg; Michael Beigl,Papers,,cosdeo2011.txt
+2,2011,paper,Context-Aware Annotations for Distributed Mobile Applications,Daniel Graff; Jan Richling; Tammo M. Stupp; Matthias Werner,Papers,,cosdeo2011.txt
+3,2011,session,Papers,,,,cosdeo2011b.txt
+3,2011,paper,Evaluation of two Control Systems for Smart Environments,Martin Dyrba; Robert Nicolay; Sebastian Bader; Thomas Kirste,Papers,,cosdeo2011b.txt
+3,2011,paper,Challenges for device-free radio-based activity recognition,Markus Scholz; Stephan Sigg; Hedda R. Schmidtke; Michael Beigl,Papers,,cosdeo2011b.txt
+4,2013,session,Organizers,,,,cosdeo2013.txt
+4,2013,talk,Organizing committee,Markus Scholz (organizer); Stephan Sigg (organizer); Moustafa Youssef (organizer),Organizers,,cosdeo2013.txt
+4,2013,session,Papers,,,,cosdeo2013.txt
+4,2013,paper,CoSDEO 2013: device-free radio-based recognition,Markus Scholz; Stephan Sigg; Moustafa Youssef,Papers,,cosdeo2013.txt
+4,2013,paper,Adaptive clustering for device free user positioning utilizing passive RFID,Benjamin Wagner; Dirk Timmermann,Papers,,cosdeo2013.txt
+4,2013,paper,Ambient intelligence sensing using array sensor: device-free radio based approach,Jihoon Hong; Tomoaki Ohtsuki,Papers,,cosdeo2013.txt
+4,2013,paper,Joint localization and activity recognition from ambient FM broadcast signals,Shuyu Shi; Stephan Sigg; Yusheng Ji,Papers,,cosdeo2013.txt
+4,2013,paper,RF-Based device-free recognition of simultaneously conducted activities,Stephan Sigg; Shuyu Shi; Yusheng Ji,Papers,,cosdeo2013.txt
+4,2013,paper,New insights into wifi-based device-free localization,Heba Aly; Moustafa Youssef,Papers,,cosdeo2013.txt
+4,2013,paper,Device-free indoor localization using ambient radio signals,Andrei Popleteev,Papers,,cosdeo2013.txt
+5,2016,session,Organizers,,,,cosdeo2016.txt
+5,2016,talk,Organizing committee,Flora Dilys Salim (organizer); Stephan Sigg (organizer); Chenren Xu (organizer),Organizers,,cosdeo2016.txt
+5,2016,session,Invited talks,,,,cosdeo2016.txt
+5,2016,keynote,A Decade Later - Challenges: Device-free Passive Localization for Wireless Environments,Moustafa Youssef,Invited talks,,cosdeo2016.txt
+5,2016,invited,Enabling Efficient Deep Learning Inference on Mobile Devices,Sourav Bhattacharya,Invited talks,,cosdeo2016.txt
+5,2016,session,"Depth, sound, and environmental sensors",,,,cosdeo2016.txt
+5,2016,paper,QuickFind: Fast and contact-free object detection using a depth sensor,Henry Zhong; Salil S. Kanhere; Chun Tung Chou,"Depth, sound, and environmental sensors",,cosdeo2016.txt
+5,2016,paper,Nondeterministic sound source localization with smartphones in crowdsensing,Duc Viet Le; Jacob W. Kamminga; Hans Scholten; Paul J. M. Havinga,"Depth, sound, and environmental sensors",,cosdeo2016.txt
+5,2016,paper,Human occupancy recognition with multivariate ambient sensors,Irvan Bastian Arief Ang; Flora Dilys Salim; Margaret Hamilton,"Depth, sound, and environmental sensors",,cosdeo2016.txt
+5,2016,session,RF-based sensing,,,,cosdeo2016.txt
+5,2016,paper,Experimental accuracy assessment of radio tomographic imaging methods,Hüseyin Yigitler; Riku Jäntti,RF-based sensing,,cosdeo2016.txt
+5,2016,paper,Device-free wireless localization and activity recognition with deep learning,Xiao Zhang; Jie Wang; Qinghua Gao; Xiaorui Ma; Hongyu Wang,RF-based sensing,,cosdeo2016.txt
+5,2016,paper,Applicability of RF-based methods for emotion recognition: A survey,Muneeba Raja; Stephan Sigg,RF-based sensing,,cosdeo2016.txt
