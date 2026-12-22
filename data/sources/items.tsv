@@ -1,0 +1,46 @@
+# One row per programme item of CoSDEO. Read by tools/import_items.py.
+year	kind	title	people	source
+2010	session	Applications and systems for context computing	Stephan Sigg#82/5155	https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	paper	Integrating Context Awareness with SOA: Case Studies for Serviceoriented and Context-based Architectures	Raphael Zender#98/3821;Ulrike Lucke#l/ULucke;Djamshid Tavangarian#32/657	https://dblp.org/rec/conf/arcs/ZenderLT10
+2010	paper	A Tool Chain for a Lightweight, Robust and Uncertainty-based Context Classification System (CCS)	Henning Günther#67/6092;Firas El Simrany#34/9807;Martin Berchtold#06/1043;Michael Beigl#97/4178	https://dblp.org/rec/conf/arcs/GuntherSBB10
+2010	paper	Recording a Complex, Multi Modal Activity Data Set for Context Recognition	Paul Lukowicz#l/PaulLukowicz;Gerald Pirkl#62/7813;David Bannach#53/6669;Florian Wagner#08/3385-2;Alberto Calatroni#43/7416;Kilian Förster#38/7403;Thomas Holleczek#73/7706;Mirco Rossi#83/8305;Daniel Roggen#86/691;Gerhard Tröster#50/1065;Jakob Doppler#56/1195;Clemens Holzmann#19/1261;Andreas Riener#45/2726;Alois Ferscha#f/AloisFerscha;Ricardo Chavarriaga#25/4107	https://dblp.org/rec/conf/arcs/LukowiczPBWCFHRRTDHRFC10
+2010	paper	Activity Recognition Using Inertial Sensing for Healthcare, Wellbeing and Sports Applications: A Survey	Akin Avci#40/9390;Stephan Bosch#11/7354;Mihai Marin-Perianu#03/5290;Raluca Marin-Perianu#52/6916;Paul J. M. Havinga#h/PaulJMHavinga	https://dblp.org/rec/conf/arcs/AvciBMMH10
+2010	session	Design and development of context systems	Martin Berchtold#06/1043	https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	paper	DAG Based Context Reasoning: Optimised DAG Creation	Niklas Klein#98/2735;Klaus David#d/KlausDavid;Stephan Sigg#82/5155;Michael Beigl#97/4178	https://dblp.org/rec/conf/arcs/KleinDSB10
+2010	paper	Trust as a Design Aspect of Context Aware Systems	Shakib Manouchehri#19/1146;Matthias Söllner#43/8246;Jan Marco Leimeister#74/2619	https://dblp.org/rec/conf/arcs/ManouchehriSL10
+2010	paper	An Object-Oriented and Context-Aware Approach for Distributed Mobile Applications	Daniel Graff#61/3681;Matthias Werner#05/996-1;Helge Parzyjegla#54/1302;Jan Richling#26/5912;Gero Mühl#17/6562	https://dblp.org/rec/conf/arcs/GraffWPRM10
+2011	session	Papers		http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	paper	Scheduling for a Modular Activity Recognition System to Reduce Energy Consumption on SmartPhones	Martin Berchtold#06/1043;Henning Günther#67/6092;Matthias Budde#51/8429;Michael Beigl#97/4178	https://dblp.org/rec/conf/arcs/BerchtoldGBB11
+2011	paper	Effective Performance Metrics for Evaluating Activity Recognition Methods	Tim van Kasteren#74/5469;Hande Özgür Alemdar#76/8070;Cem Ersoy#99/6193	https://dblp.org/rec/conf/arcs/KasterenAE11
+2011	paper	Integrated Tool Chain for Recording, Handling, and Utilizing Large, Multimodal Context Data Sets for Context Recognition Systems	David Bannach#53/6669;Paul Lukowicz#l/PaulLukowicz	https://dblp.org/rec/conf/arcs/BannachL11
+2011	paper	Context Source: A Smartphone Application for Serving Context to a Generic Context Provisioning System	Michael Knappmeyer#73/3583;Daniel Brettschneider#129/7325;Saad Liaquat Kiani#35/3218;Ralf Tönjes#08/4580	https://dblp.org/rec/conf/arcs/KnappmeyerKBKT11
+2011	paper	Conceptual Integration of Security Management in Designing Context-aware Environments	Philipp Lehsten#91/1152;Ulrike Lucke#l/ULucke;Djamshid Tavangarian#32/657	https://dblp.org/rec/conf/arcs/LehstenLT11
+2011	paper	Survey on Evaluation of Context Provisioning Middleware	Michael Knappmeyer#73/3583;Saad Liaquat Kiani#35/3218;Nigel Baker#10/5401;Ahsan Ikram#19/3356;Ralf Tönjes#08/4580	https://dblp.org/rec/conf/arcs/KnappmeyerKKBIT11
+2011	paper	Context Awareness Through the RF-channel	Markus Reschke#15/10099;Sebastian Schwarzl#50/10099;Johannes Starosta#52/10098;Stephan Sigg#82/5155;Michael Beigl#97/4178	https://dblp.org/rec/conf/arcs/ReschkeSSSB11
+2011	paper	Context-Aware Annotations for Distributed Mobile Applications	Daniel Graff#61/3681;Jan Richling#26/5912;Tammo M. Stupp#129/7307;Matthias Werner#05/996-1	https://dblp.org/rec/conf/arcs/GraffRSW11
+2011b	session	Papers		https://www.ibr.cs.tu-bs.de/dus/cosdeo/technicalprogram.html
+2011b	paper	Evaluation of two Control Systems for Smart Environments	Martin Dyrba#41/10373;Robert Nicolay#;Sebastian Bader#00/3150-1;Thomas Kirste#73/1192	https://www.ibr.cs.tu-bs.de/dus/cosdeo/technicalprogram.html
+2011b	paper	Challenges for device-free radio-based activity recognition	Markus Scholz#03/379;Stephan Sigg#82/5155;Hedda R. Schmidtke#55/5205;Michael Beigl#97/4178	https://www.ibr.cs.tu-bs.de/dus/cosdeo/technicalprogram.html
+2013	session	Organizers		https://dblp.org/db/conf/huc/ubicomp2013ap.html
+2013	talk	Organizing committee	Markus Scholz [organizer]#03/379;Stephan Sigg [organizer]#82/5155;Moustafa Youssef [organizer]#52/727	https://dblp.org/db/conf/huc/ubicomp2013ap.html
+2013	session	Papers		https://dblp.org/db/conf/huc/ubicomp2013ap.html
+2013	paper	CoSDEO 2013: device-free radio-based recognition	Markus Scholz#03/379;Stephan Sigg#82/5155;Moustafa Youssef#52/727	https://dblp.org/rec/conf/huc/ScholzSY13
+2013	paper	Adaptive clustering for device free user positioning utilizing passive RFID	Benjamin Wagner#91/8849-1;Dirk Timmermann#31/178	https://dblp.org/rec/conf/huc/WagnerT13
+2013	paper	Ambient intelligence sensing using array sensor: device-free radio based approach	Jihoon Hong#74/10836;Tomoaki Ohtsuki#74/1137	https://dblp.org/rec/conf/huc/HongO13
+2013	paper	Joint localization and activity recognition from ambient FM broadcast signals	Shuyu Shi#123/9215;Stephan Sigg#82/5155;Yusheng Ji#53/4376	https://dblp.org/rec/conf/huc/ShiSJ13
+2013	paper	RF-Based device-free recognition of simultaneously conducted activities	Stephan Sigg#82/5155;Shuyu Shi#123/9215;Yusheng Ji#53/4376	https://dblp.org/rec/conf/huc/SiggSJ13
+2013	paper	New insights into wifi-based device-free localization	Heba Aly#227/1538-1;Moustafa Youssef#52/727	https://dblp.org/rec/conf/huc/AlyY13
+2013	paper	Device-free indoor localization using ambient radio signals	Andrei Popleteev#44/8682	https://dblp.org/rec/conf/huc/Popleteev13
+2016	session	Organizers		https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	talk	Organizing committee	Flora D. Salim [organizer]#08/1554;Stephan Sigg [organizer]#82/5155;Chenren Xu [organizer]#94/8865	https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	session	Invited talks		https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	keynote	A Decade Later - Challenges: Device-free Passive Localization for Wireless Environments	Moustafa Youssef#52/727	https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	invited	Enabling Efficient Deep Learning Inference on Mobile Devices	Sourav Bhattacharya#69/3637	https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	session	Depth, sound, and environmental sensors		https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	paper	QuickFind: Fast and contact-free object detection using a depth sensor	Henry Zhong#178/9773;Salil S. Kanhere#42/840;Chun Tung Chou#79/812	https://dblp.org/rec/conf/percom/ZhongKC16
+2016	paper	Nondeterministic sound source localization with smartphones in crowdsensing	Duc Viet Le#218/7469-2;Jacob W. Kamminga#178/9813;Hans Scholten#s/HansScholten;Paul J. M. Havinga#h/PaulJMHavinga	https://dblp.org/rec/conf/percom/LeKSH16
+2016	paper	Human occupancy recognition with multivariate ambient sensors	Irvan Bastian Arief Ang#178/9851;Flora Dilys Salim#08/1554;Margaret Hamilton#05/4792	https://dblp.org/rec/conf/percom/AngSH16
+2016	session	RF-based sensing		https://www.ibr.cs.tu-bs.de/Cosdeo2016/technicalprogram.html
+2016	paper	Experimental accuracy assessment of radio tomographic imaging methods	Hüseyin Yigitler#127/1000;Riku Jäntti#j/RikuJantti	https://dblp.org/rec/conf/percom/YigitlerJ16
+2016	paper	Device-free wireless localization and activity recognition with deep learning	Xiao Zhang#49/4478;Jie Wang#29/5259-3;Qinghua Gao#61/7448;Xiaorui Ma#167/0127;Hongyu Wang#96/3995-1	https://dblp.org/rec/conf/percom/ZhangWGMW16
+2016	paper	Applicability of RF-based methods for emotion recognition: A survey	Muneeba Raja#178/9831;Stephan Sigg#82/5155	https://dblp.org/rec/conf/percom/RajaS16
